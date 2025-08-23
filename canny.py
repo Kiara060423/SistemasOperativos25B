@@ -1,3 +1,4 @@
+
 import cv2
 img =cv2.imread('cartas.jpg',0)
 bordeCanny =cv2.Canny(img,100,200)
@@ -5,4 +6,5 @@ bordeCanny =cv2.Canny(img,100,200)
 cv2.imshow('Original',img)
 
 cv2.waitKey(0)
-cv2destroyAllWindows()
+cv2destroyAllWindows() 
+## fecha 22/08/2025
